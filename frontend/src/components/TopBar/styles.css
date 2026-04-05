@@ -1,0 +1,21 @@
+.topbar-appBar {
+  height: 60px;
+  display: flex;
+  justify-content: center;
+}
+
+.topbar-left {
+  font-weight: bold;
+  min-width: 200px;
+}
+
+.topbar-center {
+  flex-grow: 1;
+  text-align: center;
+}
+
+.topbar-advanced-checkbox {
+  white-space: nowrap;
+  margin-right: 0;
+}
+

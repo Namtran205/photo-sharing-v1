@@ -1,0 +1,27 @@
+.userdetail-container {
+  padding: 20px;
+}
+
+.userdetail-paper {
+  padding: 24px;
+  background-color: #f9f9f9;
+}
+
+.userdetail-name {
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.userdetail-grid {
+  margin-bottom: 20px;
+}
+
+.userdetail-label {
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.userdetail-label strong {
+  color: #333;
+}

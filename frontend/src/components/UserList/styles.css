@@ -1,0 +1,13 @@
+.userlist-header {
+  padding: 16px 0;
+  font-weight: bold;
+}
+
+.userlist-item {
+  padding: 12px 0;
+}
+
+.userlist-item:hover {
+  background-color: #f5f5f5;
+  cursor: pointer;
+}
